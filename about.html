@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Матрёшка | Троицк</title>
+  <meta name="description" content="О кофейне Матрёшка в Троицке. Уютное место с домашней атмосферой, вкусным кофе и авторской выпечкой.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .about-quote-block {
+      background: var(--red);
+      color: #fff;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .about-quote {
+      font-family: var(--font-h);
+      font-size: clamp(1.15rem, 3vw, 1.7rem);
+      font-style: italic;
+      max-width: 760px;
+      margin: 0 auto;
+      line-height: 1.75;
+    }
+    .about-quote::before { content: '«'; }
+    .about-quote::after  { content: '»'; }
+    .stat-row {
+      display: flex; gap: 1.5rem;
+      flex-wrap: wrap; margin-top: 2.5rem;
+      justify-content: center;
+    }
+    .stat-card {
+      background: var(--cream); border-radius: var(--r);
+      border: 1px solid var(--beige-dark);
+      padding: 1.5rem 2rem; text-align: center;
+      min-width: 160px; flex: 1; max-width: 200px;
+      transition: transform var(--tr), box-shadow var(--tr);
+    }
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 36px var(--shadow-red);
+    }
+    .stat-num {
+      font-family: var(--font-h); font-size: 2.2rem;
+      font-weight: 700; color: var(--red); line-height: 1;
+    }
+    .stat-label { font-size: .82rem; color: var(--text-light); margin-top: .4rem; line-height: 1.4; }
+  </style>
+</head>
+<body>
+
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="menu.html">Меню</a></li>
+    <li><a href="breakfasts.html">Завтраки</a></li>
+    <li><a href="about.html" class="active">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="vacancies.html">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Главная</a>
+  <a href="menu.html">Меню</a>
+  <a href="breakfasts.html">Завтраки</a>
+  <a href="about.html" class="active">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="vacancies.html">Вакансии</a>
+</div>
+
+<!-- ГЕРОЙ -->
+<div class="page-hero about-hero" style="padding-top:7.5rem">
+  <h1 class="page-hero-title">О нас</h1>
+  <p class="about-lead">Мы — маленькая кофейня в сердце Троицка, где каждая чашка кофе заваривается с любовью, а каждый гость чувствует себя дома.</p>
+  <div class="stat-row">
+    <div class="stat-card fade-up d1">
+      <div class="stat-num">☕</div>
+      <div class="stat-label">Авторские напитки и кофе из отборных зёрен</div>
+    </div>
+    <div class="stat-card fade-up d2">
+      <div class="stat-num">🥞</div>
+      <div class="stat-label">Завтраки ежедневно по конструктору — до 12:00</div>
+    </div>
+    <div class="stat-card fade-up d3">
+      <div class="stat-num">🏡</div>
+      <div class="stat-label">Уютный зал и тёплая атмосфера для встреч и работы</div>
+    </div>
+    <div class="stat-card fade-up d4">
+      <div class="stat-num">❤️</div>
+      <div class="stat-label">Готовим с душой каждый день с 9 утра</div>
+    </div>
+  </div>
+</div>
+
+<!-- НАША ИСТОРИЯ -->
+<section class="section">
+  <div class="container">
+    <div class="divider-wrap divider-placeholder"></div>
+    <div class="about-grid" style="margin-top:0">
+      <div class="about-img fade-left">
+        <img src="photo/photo1.jpg" alt="Интерьер кофейни Матрёшка" loading="lazy">
+      </div>
+      <div class="about-text fade-right">
+        <h2 class="sec-title" style="text-align:left;margin-bottom:1.2rem">Наша история</h2>
+        <p>Матрёшка родилась из простой идеи: создать место, где Троицк мог бы собраться за хорошим кофе. Место, которое выглядит как продолжение уютного домашнего очага — с тёплыми красками, деревенскими мотивами и запахом свежей выпечки.</p>
+        <p>Мы верим, что кофейня — это больше, чем просто заведение. Это место силы, где начинается хорошее утро, где встречаются старые друзья и рождаются новые идеи. Каждая деталь нашего интерьера и каждое блюдо в меню продуманы, чтобы ты чувствовал заботу.</p>
+        <p>Название «Матрёшка» — не случайное. Как деревянная матрёшка скрывает внутри себя множество меньших фигурок, так и наша кофейня хранит слои уюта, вкусов и историй, которые открываются с каждым посещением.</p>
+        <div class="value-chips">
+          <span class="value-chip">Качество</span>
+          <span class="value-chip">Уют</span>
+          <span class="value-chip">Тепло</span>
+          <span class="value-chip">Свежесть</span>
+          <span class="value-chip">Забота</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЦИТАТА -->
+<div class="about-quote-block">
+  <p class="about-quote fade-in">Уют — самое важное для наших посетителей. Мы создаём место, где каждая встреча становится особенной, а каждая чашка наполняет сердце теплом и вдохновением.</p>
+</div>
+
+<!-- ЧТО МЫ ПРЕДЛАГАЕМ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Что делает нас особенными</h2>
+    </div>
+    <div class="divider-wrap divider-placeholder"></div>
+    <div class="about-grid">
+      <div class="about-text fade-left">
+        <h3 style="font-family:var(--font-h);color:var(--red);font-size:1.35rem;font-style:italic;margin-bottom:.75rem">Кофе с характером</h3>
+        <p>Мы работаем с отборными зёрнами и предлагаем как классику — эспрессо, капучино, раф — так и авторские напитки: Раф Халва, Дубайский раф, Медовый раф. Каждый напиток — маленькое произведение искусства.</p>
+
+        <h3 style="font-family:var(--font-h);color:var(--red);font-size:1.35rem;font-style:italic;margin-top:1.5rem;margin-bottom:.75rem">Еда, которая радует</h3>
+        <p>От конструктора завтраков до пиццы — мы готовим всё сами. Блины, бургеры, вафли, пасты, супы, салаты. В меню каждый найдёт своё.</p>
+
+        <h3 style="font-family:var(--font-h);color:var(--red);font-size:1.35rem;font-style:italic;margin-top:1.5rem;margin-bottom:.75rem">Атмосфера как дома</h3>
+        <p>Народный узор, тёплые цвета, деревянные детали. Мы не гонимся за модными трендами — мы создаём то тепло, которое хочется возвращать снова и снова.</p>
+      </div>
+      <div class="about-img fade-right">
+        <img src="photo/photo3.jpg" alt="Атмосфера кофейни Матрёшка" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФОТО ЕДЫ -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Вкусно — это не просто слово</h2>
+      <p class="sec-sub">Каждое блюдо готовится с уважением к вкусу и качеству ингредиентов.</p>
+    </div>
+    <div class="photo-grid-4" style="margin-top:2rem">
+      <div class="photo-card fade-up d1"><img src="eda/eda1.jpg" alt="Блюдо Матрёшки" loading="lazy"></div>
+      <div class="photo-card fade-up d2"><img src="eda/eda2.jpg" alt="Блюдо Матрёшки" loading="lazy"></div>
+      <div class="photo-card fade-up d3"><img src="eda/eda3.jpg" alt="Выпечка Матрёшки" loading="lazy"></div>
+      <div class="photo-card fade-up d4"><img src="eda/eda4.jpg" alt="Напитки Матрёшки" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt" style="padding:3rem 2rem;text-align:center">
+  <div class="sec-head fade-up" style="margin-bottom:1.5rem">
+    <h2 class="sec-title">Приходи в гости</h2>
+    <p class="sec-sub">Мы ждём тебя на ул. Советской, 46. Каждый день, кроме усталости.</p>
+  </div>
+  <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+    <a href="menu.html" class="btn btn-primary">Смотреть меню</a>
+    <a href="contacts.html" class="btn btn-outline-red">Как добраться</a>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46, г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">Пн–Пт: 09:00 – 21:00<br>Сб–Вс: 10:00 – 22:00</p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Соцсети</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · <a href="tel:+79954620708" style="color:inherit">+7 (995) 462-07-08</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Матрёшка | Троицк</title>
+  <meta name="description" content="Адрес кофейни Матрёшка: ул. Советская, 46, Троицк. Телефон: +7 (995) 462-07-08. Часы работы, карта, маршрут.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contacts-info-card {
+      background: var(--cream);
+      border-radius: var(--r);
+      border: 1px solid var(--beige-dark);
+      padding: 2rem;
+      transition: transform var(--tr), box-shadow var(--tr);
+    }
+    .contacts-info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px var(--shadow-red);
+    }
+    .route-btns {
+      display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.25rem;
+    }
+    .hours-table { width: 100%; border-collapse: collapse; margin-top: .5rem; }
+    .hours-table td { padding: .5rem 0; font-size: .92rem; border-bottom: 1px solid var(--beige-dark); }
+    .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--red); }
+    .hours-table tr:last-child td { border-bottom: none; }
+    .map-section { background: var(--beige); padding: 4rem 2rem; }
+    .map-wrap {
+      max-width: 1160px; margin: 2rem auto 0;
+      border-radius: var(--r); overflow: hidden;
+      border: 1px solid var(--beige-dark);
+      height: 420px;
+      background: var(--beige-mid);
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 1rem; text-align: center;
+    }
+    .map-placeholder-icon { font-size: 3.5rem; }
+    .map-placeholder-text { color: var(--text-light); font-size: .95rem; max-width: 340px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="menu.html">Меню</a></li>
+    <li><a href="breakfasts.html">Завтраки</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html" class="active">Контакты</a></li>
+    <li><a href="vacancies.html">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Главная</a>
+  <a href="menu.html">Меню</a>
+  <a href="breakfasts.html">Завтраки</a>
+  <a href="about.html">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html" class="active">Контакты</a>
+  <a href="vacancies.html">Вакансии</a>
+</div>
+
+<!-- ГЕРОЙ -->
+<div class="page-hero">
+  <h1 class="page-hero-title">Контакты</h1>
+  <p class="page-hero-sub">Мы находимся в центре Троицка. Приходите — дверь всегда открыта!</p>
+</div>
+
+<!-- КОНТАКТНАЯ ИНФОРМАЦИЯ -->
+<section class="section" id="map">
+  <div class="container">
+    <div class="divider-wrap divider-placeholder"></div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2.5rem" class="contacts-two-col">
+
+      <!-- Адрес и маршрут -->
+      <div class="contacts-info-card fade-left">
+        <div class="contact-label">📍 Адрес</div>
+        <div class="contact-value" style="font-size:1.2rem;margin-bottom:1rem">
+          ул. Советская, 46<br>г. Троицк, Челябинская область
+        </div>
+        <div class="route-btns">
+          <a href="https://yandex.ru/maps/?rtext=~55.158,61.578&rtt=auto"
+             target="_blank" rel="noopener" class="btn btn-primary" style="padding:.65rem 1.2rem;font-size:.85rem">
+            🗺 Яндекс.Карты
+          </a>
+          <a href="https://2gis.ru/troitsk/search/Советская+46"
+             target="_blank" rel="noopener" class="btn btn-outline-red" style="padding:.65rem 1.2rem;font-size:.85rem">
+            📍 2ГИС
+          </a>
+        </div>
+      </div>
+
+      <!-- Телефон -->
+      <div class="contacts-info-card fade-right">
+        <div class="contact-label">📞 Телефон</div>
+        <div class="contact-value" style="font-size:1.4rem;margin-bottom:1rem">
+          <a href="tel:+79954620708" style="color:var(--red);font-weight:800">
+            +7 (995) 462-07-08
+          </a>
+        </div>
+        <a href="tel:+79954620708" class="btn btn-primary" style="padding:.65rem 1.5rem">
+          📞 Позвонить
+        </a>
+      </div>
+
+      <!-- Часы работы -->
+      <div class="contacts-info-card fade-left">
+        <div class="contact-label">🕐 Часы работы</div>
+        <table class="hours-table">
+          <tr>
+            <td>Понедельник – Пятница</td>
+            <td>09:00 – 21:00</td>
+          </tr>
+          <tr>
+            <td>Суббота – Воскресенье</td>
+            <td>10:00 – 22:00</td>
+          </tr>
+          <tr>
+            <td>Праздничные дни</td>
+            <td>10:00 – 22:00</td>
+          </tr>
+        </table>
+        <p style="font-size:.8rem;color:var(--text-light);margin-top:.75rem;font-style:italic">
+          * Завтраки по конструктору подаются ежедневно до 12:00
+        </p>
+      </div>
+
+      <!-- Соцсети -->
+      <div class="contacts-info-card fade-right">
+        <div class="contact-label">💬 Мы в соцсетях</div>
+        <div style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem">
+          <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener"
+             style="display:flex;align-items:center;gap:.75rem;color:var(--text);font-weight:700;font-size:.95rem;padding:.6rem .9rem;background:var(--beige);border-radius:10px;border:1px solid var(--beige-dark);transition:all var(--tr)"
+             onmouseover="this.style.background='var(--red)';this.style.color='#fff'"
+             onmouseout="this.style.background='var(--beige)';this.style.color='var(--text)'">
+            <span style="font-size:1.4rem">🫂</span>
+            <span>ВКонтакте — vk.com/matryoshka74</span>
+          </a>
+          <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener"
+             style="display:flex;align-items:center;gap:.75rem;color:var(--text);font-weight:700;font-size:.95rem;padding:.6rem .9rem;background:var(--beige);border-radius:10px;border:1px solid var(--beige-dark);transition:all var(--tr)"
+             onmouseover="this.style.background='var(--red)';this.style.color='#fff'"
+             onmouseout="this.style.background='var(--beige)';this.style.color='var(--text)'">
+            <span style="font-size:1.4rem">📸</span>
+            <span>Instagram — matreshka_coffee74</span>
+          </a>
+          <a href="https://yandex.com/maps/org/matreshka/63833010273/reviews/" target="_blank" rel="noopener"
+             style="display:flex;align-items:center;gap:.75rem;color:var(--text);font-weight:700;font-size:.95rem;padding:.6rem .9rem;background:var(--beige);border-radius:10px;border:1px solid var(--beige-dark);transition:all var(--tr)"
+             onmouseover="this.style.background='var(--red)';this.style.color='#fff'"
+             onmouseout="this.style.background='var(--beige)';this.style.color='var(--text)'">
+            <span style="font-size:1.4rem">⭐</span>
+            <span>Отзывы на Яндекс.Картах</span>
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /grid -->
+  </div>
+</section>
+
+<!-- КАРТА -->
+<div class="map-section">
+  <div class="container">
+    <div class="sec-head fade-up" style="margin-bottom:1.5rem">
+      <h2 class="sec-title">Как нас найти</h2>
+      <p class="sec-sub">ул. Советская, 46, г. Троицк — мы в центре города, рядом с остановкой</p>
+    </div>
+  </div>
+  <div class="map-wrap fade-in">
+    <div class="map-placeholder-icon">📍</div>
+    <p class="map-placeholder-text">
+      <strong>ул. Советская, 46, г. Троицк</strong><br><br>
+      Откройте карту в любом удобном приложении:
+    </p>
+    <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center">
+      <a href="https://yandex.ru/maps/?text=Советская+46+Троицк+Челябинская+область"
+         target="_blank" rel="noopener" class="btn btn-primary" style="padding:.65rem 1.3rem;font-size:.85rem">
+        Яндекс.Карты
+      </a>
+      <a href="https://2gis.ru/troitsk/search/Советская+46"
+         target="_blank" rel="noopener" class="btn btn-gold" style="padding:.65rem 1.3rem;font-size:.85rem">
+        2ГИС
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- КАК ДОБРАТЬСЯ ТЕКСТ -->
+<section class="section">
+  <div class="container" style="max-width:760px">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Как добраться</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.5rem">
+      <div class="contacts-info-card fade-left">
+        <div style="font-size:2rem;margin-bottom:.6rem">🚌</div>
+        <div class="contact-label">Общественный транспорт</div>
+        <div class="contact-value" style="font-size:.9rem">
+          Остановка «Советская» — выйти и пройти несколько шагов по ул. Советской.
+        </div>
+      </div>
+      <div class="contacts-info-card fade-right">
+        <div style="font-size:2rem;margin-bottom:.6rem">🚗</div>
+        <div class="contact-label">На автомобиле</div>
+        <div class="contact-value" style="font-size:.9rem">
+          Парковка на ул. Советской и прилегающих улицах. Введите в навигатор: <strong>Советская 46, Троицк</strong>.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46, г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">Пн–Пт: 09:00 – 21:00<br>Сб–Вс: 10:00 – 22:00</p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Соцсети</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+      <div style="margin-top:1.2rem">
+        <div class="footer-h">На картах</div>
+        <div class="social-row">
+          <a href="https://yandex.com/maps/org/matreshka/63833010273/reviews/" target="_blank" rel="noopener" class="social-btn">Яндекс</a>
+          <a href="https://2gis.ru/troitsk/search/Советская+46" target="_blank" rel="noopener" class="social-btn">2ГИС</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · <a href="tel:+79954620708" style="color:inherit">+7 (995) 462-07-08</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  /* Адаптив для двух-колоночных блоков на мобильном */
+  (function() {
+    var grid = document.querySelector('.contacts-two-col');
+    if (grid && window.innerWidth < 700) {
+      grid.style.gridTemplateColumns = '1fr';
+    }
+    window.addEventListener('resize', function() {
+      if (!grid) return;
+      grid.style.gridTemplateColumns = window.innerWidth < 700 ? '1fr' : '1fr 1fr';
+    });
+  })();
+</script>
+</body>
+</html>

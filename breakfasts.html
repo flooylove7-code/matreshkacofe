@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завтраки — Матрёшка | Троицк</title>
+  <meta name="description" content="Конструктор завтраков в кофейне Матрёшка. Собери свой идеальный завтрак. Ежедневно до 12:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .constructor-hero {
+      background: linear-gradient(135deg, var(--beige) 0%, var(--gold-pale) 100%);
+      padding: 7.5rem 2rem 4rem;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .constructor-hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='14'%3E%3Cpath d='M10,1 L19,7 L10,13 L1,7 Z' fill='%23A8322A' opacity='0.07'/%3E%3C/svg%3E");
+      background-repeat: repeat; background-size: 20px 14px;
+    }
+    .constructor-hero-inner { position: relative; z-index: 1; }
+    .constructor-badge {
+      display: inline-block;
+      background: var(--red); color: #fff;
+      font-size: .78rem; font-weight: 800;
+      letter-spacing: .12em; text-transform: uppercase;
+      padding: .35rem 1.1rem; border-radius: 50px;
+      margin-bottom: 1.2rem;
+    }
+    .how-to {
+      display: flex; gap: 1.25rem;
+      justify-content: center; flex-wrap: wrap;
+      margin: 2.5rem auto; max-width: 800px;
+    }
+    .how-step {
+      background: var(--cream); border-radius: var(--r);
+      border: 1px solid var(--beige-dark);
+      padding: 1.2rem 1.5rem; text-align: center;
+      flex: 1; min-width: 160px; max-width: 220px;
+    }
+    .how-num {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--red); color: #fff;
+      font-weight: 800; font-size: 1.1rem;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto .75rem;
+    }
+    .how-text { font-size: .85rem; color: var(--text-light); line-height: 1.55; }
+    /* конструктор item row */
+    .c-item { min-width: 140px; }
+  </style>
+</head>
+<body>
+
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="menu.html">Меню</a></li>
+    <li><a href="breakfasts.html" class="active">Завтраки</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="vacancies.html">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Главная</a>
+  <a href="menu.html">Меню</a>
+  <a href="breakfasts.html" class="active">Завтраки</a>
+  <a href="about.html">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="vacancies.html">Вакансии</a>
+</div>
+
+<!-- ГЕРОЙ ЗАВТРАКОВ -->
+<div class="constructor-hero">
+  <div class="constructor-hero-inner">
+    <div class="constructor-badge">ежедневно до 12:00</div>
+    <h1 class="page-hero-title">Конструктор завтраков</h1>
+    <p class="page-hero-sub">Выбирай основу, добавляй любимые начинки — и получай свой идеальный завтрак. Мы готовим его свежим специально для тебя.</p>
+    <div class="how-to">
+      <div class="how-step fade-up d1">
+        <div class="how-num">1</div>
+        <div class="how-text">Выбери <strong>основу</strong>: каша, блинчик, вафля или яйца</div>
+      </div>
+      <div class="how-step fade-up d2">
+        <div class="how-num">2</div>
+        <div class="how-text">Добавь <strong>дополнения</strong>: мясо, сыр, овощи, фрукты</div>
+      </div>
+      <div class="how-step fade-up d3">
+        <div class="how-num">3</div>
+        <div class="how-text">Укрась <strong>топпингом</strong> или соусом по вкусу</div>
+      </div>
+      <div class="how-step fade-up d4">
+        <div class="how-num">4</div>
+        <div class="how-num" style="background:var(--gold);color:var(--brown)">4</div>
+        <div class="how-text">Скажи нам заказ — и через несколько минут завтрак готов!</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- КОНСТРУКТОР -->
+<section class="section">
+  <div class="container">
+    <div class="constructor-wrap">
+
+      <!-- Основа -->
+      <div class="constructor-section fade-up">
+        <div class="constructor-head">🥣 Основа</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Каша овсяная</span><span class="c-item-price">90 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Блинчик 1 шт.</span><span class="c-item-price">60 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Вафля 1 шт.</span><span class="c-item-price">80 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Яйца (глазунья / омлет / скрамбл)</span><span class="c-item-price">90 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Мясное -->
+      <div class="constructor-section fade-up d1">
+        <div class="constructor-head">🥩 Мясное</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Ветчина</span><span class="c-item-price">80 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Колбаска охотничья</span><span class="c-item-price">80 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Курица</span><span class="c-item-price">80 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Форель</span><span class="c-item-price">220 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Бекон</span><span class="c-item-price">80 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Сыр -->
+      <div class="constructor-section fade-up d2">
+        <div class="constructor-head">🧀 Сыр</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Гауда</span><span class="c-item-price">60 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Фета</span><span class="c-item-price">60 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Чеддер</span><span class="c-item-price">60 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Творожный</span><span class="c-item-price">60 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Посыпать -->
+      <div class="constructor-section fade-up d1">
+        <div class="constructor-head">✨ Посыпать</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Лук фри</span><span class="c-item-price">30 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Кунжут</span><span class="c-item-price">20 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Лепестки миндаля</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Стружка кокосовая</span><span class="c-item-price">10 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Орех грецкий</span><span class="c-item-price">20 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Пармезан</span><span class="c-item-price">20 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Овощи и фрукты -->
+      <div class="constructor-section fade-up d2">
+        <div class="constructor-head">🥦 Овощи и фрукты</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Томат</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Томат черри</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Салат айсберг</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Огурец свежий</span><span class="c-item-price">30 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Огурец маринованный</span><span class="c-item-price">30 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Лук репчатый</span><span class="c-item-price">20 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Перец болгарский</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Грибы</span><span class="c-item-price">60 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Банан</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Ананас</span><span class="c-item-price">50 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Полить -->
+      <div class="constructor-section fade-up d1">
+        <div class="constructor-head">🍯 Полить</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Топинг</span><span class="c-item-price">30 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Карамель</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Сметана</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Мёд</span><span class="c-item-price">50 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Шоколад</span><span class="c-item-price">50 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Молоко сгущённое</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Паста арахисовая</span><span class="c-item-price">50 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Джем</span><span class="c-item-price">40 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Соусы -->
+      <div class="constructor-section fade-up d2">
+        <div class="constructor-head">🥄 Соус</div>
+        <div class="constructor-body">
+          <div class="constructor-items">
+            <div class="c-item"><span class="c-item-name">Сливочно-чесночный</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Барбекю</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Кетчуп</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Сырный</span><span class="c-item-price">40 ₽</span></div>
+            <div class="c-item"><span class="c-item-name">Бальзамик</span><span class="c-item-price">40 ₽</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /constructor-wrap -->
+
+    <div class="divider-wrap divider-placeholder" style="margin-top:3rem"></div>
+
+    <div style="text-align:center;margin-top:2rem">
+      <p style="font-size:1rem;color:var(--text-light);font-style:italic;margin-bottom:1.5rem">
+        Не знаешь, что выбрать? Наши бариста с удовольствием помогут составить твой завтрак!
+      </p>
+      <a href="tel:+79954620708" class="btn btn-primary" style="margin-right:.75rem">📞 Позвонить</a>
+      <a href="menu.html" class="btn btn-outline-red">Всё меню →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46, г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">Пн–Пт: 09:00 – 21:00<br>Сб–Вс: 10:00 – 22:00</p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Соцсети</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · <a href="tel:+79954620708" style="color:inherit">+7 (995) 462-07-08</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

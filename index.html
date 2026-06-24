@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Матрёшка — кофе да выпечка | Троицк</title>
+  <meta name="description" content="Кофейня Матрёшка в Троицке. Уютное место с вкусным кофе и выпечкой. Ул. Советская, 46. Режим работы: пн–пт 09:00–21:00, сб–вс 10:00–22:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Курсор -->
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<!-- Навигация -->
+<nav class="navbar hero-mode" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Главная</a></li>
+    <li><a href="menu.html">Меню</a></li>
+    <li><a href="breakfasts.html">Завтраки</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="vacancies.html">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html" class="active">Главная</a>
+  <a href="menu.html">Меню</a>
+  <a href="breakfasts.html">Завтраки</a>
+  <a href="about.html">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="vacancies.html">Вакансии</a>
+</div>
+
+<!-- ═══ ГЕРОЙ ═══ -->
+<section class="hero" id="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="">
+    <source src="video/video1.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-logo-wrap logo-placeholder"></div>
+    <h1 class="hero-title">Матрёшка</h1>
+    <p class="hero-sub">кофе да выпечка</p>
+    <div class="hero-status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Проверяем...</span>
+    </div>
+    <div class="hero-btns">
+      <a href="menu.html" class="btn btn-primary">☕ Меню</a>
+      <a href="contacts.html#map" class="btn btn-outline-white">📍 Как добраться</a>
+      <a href="tel:+79954620708" class="btn btn-outline-white">📞 Позвонить</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ У НАС УЮТНО ═══ -->
+<section class="photo-section section" id="cozy">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">У нас уютно</h2>
+      <p class="sec-sub">Уют — самое важное для наших посетителей. Мы создали место, где хочется остаться подольше.</p>
+    </div>
+    <div class="divider-wrap divider-placeholder"></div>
+    <div class="photo-grid-3">
+      <div class="photo-card fade-up d1">
+        <img src="photo/photo3.jpg" alt="Интерьер кофейни Матрёшка" loading="lazy">
+      </div>
+      <div class="photo-card fade-up d2">
+        <img src="photo/photo1.jpg" alt="Уютный зал кофейни Матрёшка" loading="lazy">
+      </div>
+      <div class="photo-card fade-up d3">
+        <img src="photo/photo2.jpg" alt="Атмосфера в Матрёшке" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ПОМИМО УЮТА — ВКУСНО ═══ -->
+<section class="photo-section section section-alt" id="tasty">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Помимо уюта у нас — вкусно</h2>
+      <p class="sec-sub">Качество еды и кофе — наш приоритет. Каждое блюдо готовится с душой и вниманием к деталям.</p>
+    </div>
+    <div class="divider-wrap divider-placeholder"></div>
+    <div class="photo-grid-4">
+      <div class="photo-card fade-up d1">
+        <img src="eda/eda1.jpg" alt="Блюдо кофейни Матрёшка" loading="lazy">
+      </div>
+      <div class="photo-card fade-up d2">
+        <img src="eda/eda2.jpg" alt="Еда в Матрёшке" loading="lazy">
+      </div>
+      <div class="photo-card fade-up d3">
+        <img src="eda/eda3.jpg" alt="Выпечка кофейни Матрёшка" loading="lazy">
+      </div>
+      <div class="photo-card fade-up d4">
+        <img src="eda/eda4.jpg" alt="Напитки в Матрёшке" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ НАВИГАЦИЯ ПО РАЗДЕЛАМ ═══ -->
+<section class="teasers">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Загляните к нам</h2>
+    </div>
+    <div class="teasers-grid">
+      <a href="menu.html" class="teaser-card fade-up d1">
+        <div class="teaser-icon">📋</div>
+        <div class="teaser-title">Полное меню</div>
+        <div class="teaser-text">Кофе, завтраки, горячее, выпечка, супы и многое другое</div>
+      </a>
+      <a href="breakfasts.html" class="teaser-card fade-up d2">
+        <div class="teaser-icon">🥞</div>
+        <div class="teaser-title">Завтраки</div>
+        <div class="teaser-text">Конструктор завтраков — собери свой идеальный утренний перекус</div>
+      </a>
+      <a href="about.html" class="teaser-card fade-up d3">
+        <div class="teaser-icon">🏡</div>
+        <div class="teaser-title">О нас</div>
+        <div class="teaser-text">История и атмосфера любимой кофейни Троицка</div>
+      </a>
+      <a href="reviews.html" class="teaser-card fade-up d1">
+        <div class="teaser-icon">⭐</div>
+        <div class="teaser-title">Отзывы</div>
+        <div class="teaser-text">Что говорят наши гости о Матрёшке</div>
+      </a>
+      <a href="contacts.html" class="teaser-card fade-up d2">
+        <div class="teaser-icon">📍</div>
+        <div class="teaser-title">Контакты</div>
+        <div class="teaser-text">Адрес, часы работы, карта и маршрут до нас</div>
+      </a>
+      <a href="vacancies.html" class="teaser-card fade-up d3">
+        <div class="teaser-icon">💼</div>
+        <div class="teaser-title">Вакансии</div>
+        <div class="teaser-text">Хочешь работать в тёплой команде Матрёшки?</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ФУТЕР ═══ -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением, а кухня очаровывает. Место, где каждая встреча становится особенной.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46<br>г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">
+          Пн–Пт: 09:00 – 21:00<br>
+          Сб–Вс: 10:00 – 22:00
+        </p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Мы в соцсетях</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+      <div style="margin-top:1.5rem">
+        <div class="footer-h">Найти на карте</div>
+        <div class="social-row">
+          <a href="https://yandex.ru/maps/?text=Советская+46+Троицк+Челябинская+область" target="_blank" rel="noopener" class="social-btn">Яндекс.Карты</a>
+          <a href="https://2gis.ru/troitsk/search/Советская+46" target="_blank" rel="noopener" class="social-btn">2ГИС</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · +7 (995) 462-07-08</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

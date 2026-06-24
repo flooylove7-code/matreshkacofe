@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вакансии — Матрёшка | Троицк</title>
+  <meta name="description" content="Работа в кофейне Матрёшка, Троицк. Присоединяйся к тёплой команде!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .team-values {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.25rem; margin-top: 2.5rem;
+    }
+    .team-value-card {
+      background: var(--cream); border-radius: var(--r);
+      border: 1px solid var(--beige-dark);
+      padding: 1.5rem; text-align: center;
+      transition: transform var(--tr), box-shadow var(--tr);
+    }
+    .team-value-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 36px var(--shadow-red);
+    }
+    .tv-icon { font-size: 2.2rem; margin-bottom: .6rem; }
+    .tv-title { font-weight: 800; color: var(--red); margin-bottom: .35rem; }
+    .tv-text  { font-size: .85rem; color: var(--text-light); line-height: 1.55; }
+
+    .vac-positions {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem; margin-top: 2rem;
+    }
+    .vac-pos-card {
+      background: var(--cream); border-radius: var(--r);
+      border: 2px solid var(--beige-dark);
+      padding: 1.5rem 1.75rem;
+      transition: transform var(--tr), box-shadow var(--tr), border-color var(--tr);
+    }
+    .vac-pos-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 36px var(--shadow-red);
+      border-color: var(--red);
+    }
+    .vac-pos-icon { font-size: 1.8rem; margin-bottom: .6rem; }
+    .vac-pos-title { font-family: var(--font-h); font-size: 1.2rem; font-style: italic; color: var(--red); margin-bottom: .5rem; }
+    .vac-pos-text  { font-size: .88rem; color: var(--text-light); line-height: 1.6; margin-bottom: 1rem; }
+    .vac-pos-badge {
+      display: inline-block;
+      background: var(--gold-pale); color: var(--brown-mid);
+      font-size: .76rem; font-weight: 800;
+      padding: .25rem .7rem; border-radius: 50px;
+      border: 1px solid var(--beige-dark);
+    }
+  </style>
+</head>
+<body>
+
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="menu.html">Меню</a></li>
+    <li><a href="breakfasts.html">Завтраки</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="vacancies.html" class="active">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Главная</a>
+  <a href="menu.html">Меню</a>
+  <a href="breakfasts.html">Завтраки</a>
+  <a href="about.html">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="vacancies.html" class="active">Вакансии</a>
+</div>
+
+<!-- ГЕРОЙ -->
+<div class="page-hero">
+  <h1 class="page-hero-title">Работа в Матрёшке</h1>
+  <p class="page-hero-sub">Ищешь место, где тепло, вкусно и в хорошей компании? Присоединяйся к нашей команде — мы рады людям с душой.</p>
+</div>
+
+<!-- ГЛАВНАЯ КАРТОЧКА -->
+<section class="section">
+  <div class="container">
+    <div class="divider-wrap divider-placeholder"></div>
+
+    <div class="vac-card fade-up">
+      <div class="vac-icon">☕</div>
+      <h2 class="vac-title">Стань частью команды Матрёшки</h2>
+      <p class="vac-text">
+        Матрёшка — это не просто кофейня. Это дружная команда, которая каждый день создаёт уют для гостей Троицка.
+        Мы ценим открытость, желание развиваться и любовь к своему делу.
+        Опыт приветствуется, но главное — твой характер и желание работать с людьми.
+      </p>
+      <div class="vac-perks">
+        <span class="vac-perk">🕐 Гибкий график</span>
+        <span class="vac-perk">☕ Кофе за счёт заведения</span>
+        <span class="vac-perk">👥 Дружный коллектив</span>
+        <span class="vac-perk">📈 Возможность роста</span>
+        <span class="vac-perk">🎓 Обучение</span>
+        <span class="vac-perk">🏡 Уютное рабочее место</span>
+      </div>
+      <a href="https://vk.com/app5619682_-230388175?ref=group_menu"
+         target="_blank" rel="noopener"
+         class="btn btn-primary" style="font-size:1rem;padding:.9rem 2.5rem">
+        📋 Откликнуться на вакансию
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ОТКРЫТЫЕ ВАКАНСИИ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Открытые позиции</h2>
+      <p class="sec-sub">Мы всегда в поиске талантливых и увлечённых людей</p>
+    </div>
+    <div class="divider-wrap divider-placeholder"></div>
+    <div class="vac-positions">
+
+      <div class="vac-pos-card fade-up d1">
+        <div class="vac-pos-icon">☕</div>
+        <div class="vac-pos-title">Бариста</div>
+        <div class="vac-pos-text">Готовить вкусный кофе — это искусство. Будешь создавать капучино, рафы и авторские напитки, заряжать гостей позитивом с первого утреннего глотка.</div>
+        <span class="vac-pos-badge">Полная / частичная занятость</span>
+      </div>
+
+      <div class="vac-pos-card fade-up d2">
+        <div class="vac-pos-icon">🍳</div>
+        <div class="vac-pos-title">Повар / Кухонный работник</div>
+        <div class="vac-pos-text">Приготовление блюд меню: завтраки, горячее, блины, бургеры, вафли. Будешь частью кухонной команды, которая кормит и радует Троицк каждый день.</div>
+        <span class="vac-pos-badge">Полная занятость</span>
+      </div>
+
+      <div class="vac-pos-card fade-up d3">
+        <div class="vac-pos-icon">😊</div>
+        <div class="vac-pos-title">Официант / Кассир</div>
+        <div class="vac-pos-text">Встречать гостей с улыбкой, принимать заказы, создавать ту самую уютную атмосферу, за которую нас любят. Общение с людьми — твоя сильная сторона.</div>
+        <span class="vac-pos-badge">Гибкий график</span>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="https://vk.com/app5619682_-230388175?ref=group_menu"
+         target="_blank" rel="noopener"
+         class="btn btn-primary">
+        Отправить анкету →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ПОЧЕМУ МЫ -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <h2 class="sec-title">Почему работать в Матрёшке классно</h2>
+    </div>
+    <div class="team-values">
+      <div class="team-value-card fade-up d1">
+        <div class="tv-icon">🤝</div>
+        <div class="tv-title">Тёплая команда</div>
+        <div class="tv-text">У нас нет «токсичных» отношений — только поддержка и взаимопомощь. Ты быстро станешь своим.</div>
+      </div>
+      <div class="team-value-card fade-up d2">
+        <div class="tv-icon">☕</div>
+        <div class="tv-title">Безлимитный кофе</div>
+        <div class="tv-text">Работаешь в кофейне — значит кофе льётся рекой. Пробуй, учись, наслаждайся.</div>
+      </div>
+      <div class="team-value-card fade-up d3">
+        <div class="tv-icon">📚</div>
+        <div class="tv-title">Обучение</div>
+        <div class="tv-text">Нет опыта? Не беда. Мы научим всему с нуля и поможем вырасти в профессионала.</div>
+      </div>
+      <div class="team-value-card fade-up d4">
+        <div class="tv-icon">⏰</div>
+        <div class="tv-title">Гибкий график</div>
+        <div class="tv-text">Рассматриваем разные форматы — полный день, частичная занятость, работа студентов.</div>
+      </div>
+      <div class="team-value-card fade-up d1">
+        <div class="tv-icon">🏡</div>
+        <div class="tv-title">Уютное место работы</div>
+        <div class="tv-text">Красивый интерьер, приятная музыка и гости, которые приходят за вдохновением. Работать здесь — удовольствие.</div>
+      </div>
+      <div class="team-value-card fade-up d2">
+        <div class="tv-icon">📍</div>
+        <div class="tv-title">Центр Троицка</div>
+        <div class="tv-text">Удобное расположение — рядом остановки, пешеходная доступность из любой части центра.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--red);padding:4rem 2rem;text-align:center;color:#fff">
+  <h2 style="font-family:var(--font-h);font-size:clamp(1.5rem,3vw,2.2rem);font-style:italic;margin-bottom:.75rem" class="fade-up">
+    Готов стать частью нашей истории?
+  </h2>
+  <p style="font-size:1rem;opacity:.85;max-width:480px;margin:0 auto 1.8rem;line-height:1.65" class="fade-up d1">
+    Заполни анкету — мы свяжемся с тобой в ближайшее время. Или просто зайди к нам и познакомься лично!
+  </p>
+  <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap" class="fade-up d2">
+    <a href="https://vk.com/app5619682_-230388175?ref=group_menu"
+       target="_blank" rel="noopener"
+       class="btn" style="background:#fff;color:var(--red);border-color:#fff">
+      📋 Заполнить анкету
+    </a>
+    <a href="tel:+79954620708" class="btn btn-outline-white">
+      📞 Позвонить нам
+    </a>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46, г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">Пн–Пт: 09:00 – 21:00<br>Сб–Вс: 10:00 – 22:00</p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Соцсети</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · <a href="tel:+79954620708" style="color:inherit">+7 (995) 462-07-08</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

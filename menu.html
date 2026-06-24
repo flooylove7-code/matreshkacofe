@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Матрёшка | Троицк</title>
+  <meta name="description" content="Полное меню кофейни Матрёшка: завтраки, горячее, блины, бургеры, кофе, чай, лимонады.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cur"></div>
+<div class="cur-dot"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-svg logo-placeholder"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Матрёшка</span>
+      <span class="nav-logo-sub">кофе да выпечка</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="menu.html" class="active">Меню</a></li>
+    <li><a href="breakfasts.html">Завтраки</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="reviews.html">Отзывы</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="vacancies.html">Вакансии</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Главная</a>
+  <a href="menu.html" class="active">Меню</a>
+  <a href="breakfasts.html">Завтраки</a>
+  <a href="about.html">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="vacancies.html">Вакансии</a>
+</div>
+
+<!-- Шапка страницы -->
+<div class="page-hero">
+  <h1 class="page-hero-title">Меню</h1>
+  <p class="page-hero-sub">Всё самое вкусное — в одном месте. Завтраки ежедневно до 12:00.</p>
+</div>
+
+<!-- Липкие вкладки -->
+<div class="menu-tabs-wrap">
+  <div class="menu-tabs">
+    <button class="tab-btn" data-target="breakfasts-menu">Завтраки</button>
+    <button class="tab-btn" data-target="sandwiches">Сэндвичи</button>
+    <button class="tab-btn" data-target="burgers">Бургеры</button>
+    <button class="tab-btn" data-target="main-dishes">Горячее</button>
+    <button class="tab-btn" data-target="dumplings">Пельмени</button>
+    <button class="tab-btn" data-target="salads">Салаты</button>
+    <button class="tab-btn" data-target="soups">Супы</button>
+    <button class="tab-btn" data-target="waffles">Вафли</button>
+    <button class="tab-btn" data-target="pancakes">Блины</button>
+    <button class="tab-btn" data-target="friture">Фритюр</button>
+    <button class="tab-btn" data-target="pizza">Пицца</button>
+    <button class="tab-btn" data-target="coffee">Напитки</button>
+    <button class="tab-btn" data-target="tea">Чай & Лимонады</button>
+    <button class="tab-btn" data-target="seasonal">Сезонное</button>
+  </div>
+</div>
+
+<!-- ═══ ЗАВТРАКИ ═══ -->
+<section class="menu-section" id="breakfasts-menu">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Конструктор завтраков</h2>
+    <p class="menu-section-note">Ежедневно до 12:00 · <a href="breakfasts.html" style="color:var(--red);font-weight:700">Подробнее →</a></p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Каша овсяная</div>
+        <div class="menu-item-price">90 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Блинчик</div>
+        <div class="menu-item-price">60 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Вафля</div>
+        <div class="menu-item-price">80 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Яйца</div>
+        <div class="menu-item-comp">Глазунья / омлет / скрамбл</div>
+        <div class="menu-item-price">90 ₽</div>
+      </div>
+    </div>
+    <p style="margin-top:1.2rem;font-size:.85rem;color:var(--text-light)">
+      + широкий выбор дополнений: мясо, сыры, овощи, фрукты, топпинги, соусы.
+      <a href="breakfasts.html" style="color:var(--red);font-weight:700">Открыть конструктор →</a>
+    </p>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ СЭНДВИЧИ ═══ -->
+<section class="menu-section section-alt" id="sandwiches">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Сэндвичи</h2>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Классический</div>
+        <div class="menu-item-comp">Хлеб, салат айсберг, ветчина, лук красный, чеддер, помидор, огурец маринованный, соус гриль</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Жульен</div>
+        <div class="menu-item-comp">Хлеб, курица, грибы в сметанном соусе, чеддер, соус сливочно-чесночный</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Пепперони</div>
+        <div class="menu-item-comp">Хлеб, чеддер, моцарелла, томат, пепперони, соус сливочно-чесночный</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ БУРГЕРЫ ═══ -->
+<section class="menu-section" id="burgers">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Бургеры</h2>
+    <p class="menu-section-note">Дополнительная котлета — +100 ₽</p>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Чизбургер классический</div>
+        <div class="menu-item-comp">Бриошь, котлета, чеддер, лук красный, огурцы маринованные, кетчуп, соус горчичный</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Чикенбургер</div>
+        <div class="menu-item-comp">Бриошь, котлета куриная, чеддер, соус тартар, салат айсберг, томат</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Фрешбургер</div>
+        <div class="menu-item-comp">Бриошь, котлета, салат айсберг, томат, чеддер, лук красный, соус гриль</div>
+        <div class="menu-item-price">330 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Матрёшка бургер</div>
+        <div class="menu-item-comp">Бриошь, котлета, бекон, лук фри, чеддер, огурец маринованный, соус барбекю</div>
+        <div class="menu-item-price">350 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ ГОРЯЧЕЕ ═══ -->
+<section class="menu-section section-alt" id="main-dishes">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Вторые блюда</h2>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Шницель куриный с картофелем по-деревенски</div>
+        <div class="menu-item-comp">Филе куриное, панировка, картофель по-деревенски, лимон</div>
+        <div class="menu-item-price">460 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Картошка жареная с грибами</div>
+        <div class="menu-item-comp">Картофель, грибы, лук</div>
+        <div class="menu-item-price">240 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Паста карбонара</div>
+        <div class="menu-item-comp">Спагетти, сливки, бекон, чеснок, пармезан</div>
+        <div class="menu-item-price">390 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Паста болоньезе</div>
+        <div class="menu-item-comp">Спагетти, соус томатный, фарш, пармезан</div>
+        <div class="menu-item-price">390 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Паста сырная</div>
+        <div class="menu-item-price">390 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ПЕЛЬМЕНИ И ВАРЕНИКИ ═══ -->
+<section class="menu-section" id="dumplings">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Пельмени</h2>
+    <p class="menu-section-note">* Можно пожарить</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Свинина – говядина</div>
+        <div class="menu-item-comp">230 г</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Курица</div>
+        <div class="menu-item-comp">230 г</div>
+        <div class="menu-item-price">280 ₽</div>
+      </div>
+    </div>
+
+    <h2 class="menu-section-title" style="margin-top:2rem">Вареники</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Картофель</div>
+        <div class="menu-item-comp">230 г</div>
+        <div class="menu-item-price">200 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Картофель с грибами</div>
+        <div class="menu-item-comp">230 г</div>
+        <div class="menu-item-price">240 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ САЛАТЫ ═══ -->
+<section class="menu-section section-alt" id="salads">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Салаты</h2>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Цезарь с курицей</div>
+        <div class="menu-item-comp">Салат айсберг, соус цезарь, помидор черри, сухари, курица, пармезан</div>
+        <div class="menu-item-price">340 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Избушка</div>
+        <div class="menu-item-comp">Курица копчёная, морковь по-корейски, яйцо, сыр, лук фри</div>
+        <div class="menu-item-price">240 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">С лососем, яйцом пашот и ореховым соусом</div>
+        <div class="menu-item-comp">Салат айсберг, форель с/с, помидор черри, огурец, яйцо пашот, соус ореховый</div>
+        <div class="menu-item-price">540 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ СУПЫ ═══ -->
+<section class="menu-section" id="soups">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Супы</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Борщ говяжий</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Сырный крем-суп</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Окрошка</div>
+        <div class="menu-item-comp">На выбор: на квасе, на минералке, на кефире</div>
+        <div class="menu-item-price">240 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ ВЕНСКИЕ ВАФЛИ ═══ -->
+<section class="menu-section section-alt" id="waffles">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Венские вафли</h2>
+    <p class="menu-section-note" style="margin-bottom:.5rem;font-weight:700;color:var(--brown-mid)">Сытные</p>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Охотничья</div>
+        <div class="menu-item-comp">Вафля, салат айсберг, колбаски охотничьи, огурец маринованный, соус ранч, соус барбекю, лук фри</div>
+        <div class="menu-item-price">490 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Цезарь</div>
+        <div class="menu-item-comp">Вафля, салат айсберг, филе куриное, помидоры черри, пармезан, соус цезарь</div>
+        <div class="menu-item-price">490 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Филадельфия</div>
+        <div class="menu-item-comp">Вафля, форель с/с, сыр творожный, салат айсберг, яйцо пашот, огурец, кунжут, соус ореховый</div>
+        <div class="menu-item-price">640 ₽</div>
+      </div>
+    </div>
+    <p class="menu-section-note" style="margin-top:1.5rem;margin-bottom:.5rem;font-weight:700;color:var(--brown-mid)">Сладкие</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">С бананом, шоколадом и воздушной пшеницей</div>
+        <div class="menu-item-price">460 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">С печёным яблоком, корицей и карамелью</div>
+        <div class="menu-item-price">460 ₽</div>
+      </div>
+    </div>
+    <h2 class="menu-section-title" style="margin-top:2rem">Сырники</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Классические</div>
+        <div class="menu-item-comp">С добавкой на выбор: сметана, сгущённое молоко, джем</div>
+        <div class="menu-item-price">260 ₽</div>
+      </div>
+    </div>
+    <h2 class="menu-section-title" style="margin-top:2rem">Драники</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Классические со сметаной</div>
+        <div class="menu-item-comp">220 г</div>
+        <div class="menu-item-price">260 ₽</div>
+      </div>
+    </div>
+    <h2 class="menu-section-title" style="margin-top:2rem">Чебуреки</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">С фаршем</div>
+        <div class="menu-item-price">260 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ БЛИНЫ ═══ -->
+<section class="menu-section" id="pancakes">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Блины</h2>
+
+    <p class="menu-section-note" style="margin-bottom:.5rem;font-weight:700;color:var(--brown-mid)">Классические</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">С добавкой на выбор</div>
+        <div class="menu-item-comp">Сметана, сгущённое молоко, джем · 3 штуки</div>
+        <div class="menu-item-price">160 ₽</div>
+      </div>
+    </div>
+
+    <p class="menu-section-note" style="margin-top:1.5rem;margin-bottom:.5rem;font-weight:700;color:var(--brown-mid)">Сытные</p>
+    <div class="menu-grid-wide">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">С курицей, сыром и грибами в сметанном соусе</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">С ветчиной и сыром</div>
+        <div class="menu-item-price">260 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">С фаршем BBQ, огурцом и сыром</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Рулетики с творожным сыром и форелью</div>
+        <div class="menu-item-price">380 ₽</div>
+      </div>
+    </div>
+
+    <p class="menu-section-note" style="margin-top:1.5rem;margin-bottom:.5rem;font-weight:700;color:var(--brown-mid)">Сладкие</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Рафаэлло</div>
+        <div class="menu-item-price">220 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">С шоколадом и вишней</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">С бананом и карамелью</div>
+        <div class="menu-item-price">290 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Рулетики с творогом и клубничным пюре</div>
+        <div class="menu-item-price">250 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ ФРИТЮР ═══ -->
+<section class="menu-section section-alt" id="friture">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Фритюр</h2>
+    <p class="menu-section-note">Соус — 40 ₽: кетчуп, сметана, тартар, горчичный, барбекю, сырный, ранч, гриль</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Наггетсы куриные</div>
+        <div class="menu-item-comp">5 штук</div>
+        <div class="menu-item-price">220 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Картофель фри</div>
+        <div class="menu-item-comp">150 г</div>
+        <div class="menu-item-price">200 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Картофель по-деревенски</div>
+        <div class="menu-item-comp">150 г</div>
+        <div class="menu-item-price">200 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Сырные палочки</div>
+        <div class="menu-item-comp">5 штук</div>
+        <div class="menu-item-price">250 ₽</div>
+      </div>
+    </div>
+
+    <h2 class="menu-section-title" style="margin-top:2rem" id="pizza">Пицца римская</h2>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">С курицей и грибами</div>
+        <div class="menu-item-price">590 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">С ветчиной и томатом</div>
+        <div class="menu-item-price">590 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Пепперони</div>
+        <div class="menu-item-price">590 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ КОФЕ ═══ -->
+<section class="menu-section" id="coffee">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Кофе</h2>
+    <div class="drinks-cols">
+      <div>
+        <div class="drinks-group-title">Без молока</div>
+        <div class="drink-row">
+          <div><span class="drink-name">Эспрессо</span> <span class="drink-size">60 мл</span></div>
+          <div class="drink-price">170 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Американо</span> <span class="drink-size">220 мл</span></div>
+          <div class="drink-price">190 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Американо</span> <span class="drink-size">350 мл</span></div>
+          <div class="drink-price">210 ₽</div>
+        </div>
+      </div>
+      <div>
+        <div class="drinks-group-title">С молоком</div>
+        <div class="drink-row">
+          <div><span class="drink-name">Капучино</span> <span class="drink-size">220 мл</span></div>
+          <div class="drink-price">210 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Капучино</span> <span class="drink-size">350 мл</span></div>
+          <div class="drink-price">230 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Латте</span> <span class="drink-size">250 мл</span></div>
+          <div class="drink-price">210 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Латте</span> <span class="drink-size">400 мл</span></div>
+          <div class="drink-price">230 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Флэт Уайт</span> <span class="drink-size">250 мл</span></div>
+          <div class="drink-price">230 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Раф</span> <span class="drink-size">220 мл</span></div>
+          <div class="drink-price">250 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Раф</span> <span class="drink-size">350 мл</span></div>
+          <div class="drink-price">280 ₽</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.8rem">Не кофе</div>
+    <div class="drinks-cols">
+      <div>
+        <div class="drink-row">
+          <div><span class="drink-name">Молочный коктейль</span> <span class="drink-size">400 мл</span></div>
+          <div class="drink-price">230 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Какао</span> <span class="drink-size">220 мл</span></div>
+          <div class="drink-price">210 ₽</div>
+        </div>
+        <div class="drink-row">
+          <div><span class="drink-name">Какао</span> <span class="drink-size">350 мл</span></div>
+          <div class="drink-price">230 ₽</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.8rem">Авторские напитки — 220/350 мл → 290/320 ₽</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Раф Халва</div>
+        <div class="menu-item-comp">Эспрессо, сливки, молоко, халва, сироп</div>
+        <div class="menu-item-price">290 / 320 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Дубайский раф</div>
+        <div class="menu-item-comp">Эспрессо, сливки, молоко, соус шоколадный, сироп</div>
+        <div class="menu-item-price">290 / 320 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Медовый раф</div>
+        <div class="menu-item-comp">Эспрессо, сливки, молоко, мёд</div>
+        <div class="menu-item-price">290 / 320 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Капучино Синабон</div>
+        <div class="menu-item-comp">Молоко, эспрессо, сироп, молоко сгущённое</div>
+        <div class="menu-item-price">290 / 320 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Мокко классический</div>
+        <div class="menu-item-comp">Эспрессо, сливки, молоко, шоколад</div>
+        <div class="menu-item-price">290 / 320 ₽</div>
+      </div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.8rem">Добавить в напиток</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Альтернативное молоко</div>
+        <div class="menu-item-price">+60 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Сироп</div>
+        <div class="menu-item-comp">Миндаль, карамель, имбирный пряник, шоколад, солёная карамель, кокос, банан, малина, лесной орех, ваниль</div>
+        <div class="menu-item-price">+30 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ ЧАЙ И ЛИМОНАДЫ ═══ -->
+<section class="menu-section section-alt" id="tea">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Чай</h2>
+
+    <div class="drinks-group-title">Листовой — 650 мл</div>
+    <div class="drinks-cols">
+      <div>
+        <div class="drink-row"><div class="drink-name">Чёрный</div><div class="drink-price">270 ₽</div></div>
+        <div class="drink-row"><div class="drink-name">Зелёный</div><div class="drink-price">270 ₽</div></div>
+        <div class="drink-row"><div class="drink-name">Травяной</div><div class="drink-price">270 ₽</div></div>
+        <div class="drink-row"><div class="drink-name">Каркаде</div><div class="drink-price">270 ₽</div></div>
+        <div class="drink-row"><div><span class="drink-name">Чай с собой</span> <span class="drink-size">400 мл</span></div><div class="drink-price">150 ₽</div></div>
+        <div class="drink-row"><div class="drink-name">+ Молоко</div><div class="drink-price">+30 ₽</div></div>
+      </div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.5rem">Фирменный — 650 мл → 310 ₽</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Чёрный с клюквой и хвоей</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Чёрный с облепихой и цитрусами</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Каркаде с клубникой</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Зелёный с жасмином и манго</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Зелёный со смородиной, малиной и лимоном</div>
+        <div class="menu-item-price">310 ₽</div>
+      </div>
+    </div>
+    <p style="font-size:.82rem;color:var(--text-light);margin-top:.8rem">* Фирменный чай с собой (400 мл) — 230 ₽</p>
+
+    <h2 class="menu-section-title" style="margin-top:2.5rem">Лимонады</h2>
+    <p class="menu-section-note">400 мл — 250 ₽ · 1000 мл — 460 ₽</p>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Малина – гранат</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Груша – бергамот</div></div>
+      <div class="menu-item fade-up d2"><div class="menu-item-name">Киви – яблоко</div></div>
+      <div class="menu-item fade-up d3"><div class="menu-item-name">Облепиха – апельсин</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Вишнёвый спритц</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap divider-placeholder" style="padding:0 2rem;max-width:1160px;margin:0 auto"></div>
+
+<!-- ═══ СЕЗОННОЕ ═══ -->
+<section class="menu-section" id="seasonal">
+  <div class="menu-section-inner">
+    <div class="ornament-border"></div>
+    <h2 class="menu-section-title">Летнее меню</h2>
+
+    <div class="drinks-group-title">Кофе — 400 мл</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Айс латте</div><div class="menu-item-price">260 ₽</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Бамбл</div><div class="menu-item-price">290 ₽</div></div>
+      <div class="menu-item fade-up d2"><div class="menu-item-name">Эспрессо шейк</div><div class="menu-item-price">290 ₽</div></div>
+      <div class="menu-item fade-up d3"><div class="menu-item-name">Айс какао</div><div class="menu-item-price">290 ₽</div></div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.5rem">Ice Tea — 400 мл</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Груша – мята</div><div class="menu-item-price">280 ₽</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Апельсин – манго</div><div class="menu-item-price">280 ₽</div></div>
+      <div class="menu-item fade-up d2"><div class="menu-item-name">Личи – вишня</div><div class="menu-item-price">280 ₽</div></div>
+      <div class="menu-item fade-up d3"><div class="menu-item-name">Bubble Tea</div><div class="menu-item-price">350 ₽</div></div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.5rem">Лимонад — 400 мл</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Мохито классический</div><div class="menu-item-price">260 ₽</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Мохито клубничный</div><div class="menu-item-price">260 ₽</div></div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.5rem">Смузи — 400 мл</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Манго – кокос</div><div class="menu-item-price">300 ₽</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Смородина – малина</div><div class="menu-item-price">300 ₽</div></div>
+      <div class="menu-item fade-up d2"><div class="menu-item-name">Черника – банан</div><div class="menu-item-price">300 ₽</div></div>
+    </div>
+
+    <h2 class="menu-section-title" style="margin-top:3rem">Зимнее меню</h2>
+
+    <div class="drinks-group-title">Кофе и какао</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up">
+        <div class="menu-item-name">Капучино Синнабон</div>
+        <div class="menu-item-price">260 / 290 ₽</div>
+        <div class="menu-item-note">220 мл / 350 мл</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Горячий бамбл с имбирём</div>
+        <div class="menu-item-price">290 ₽</div>
+        <div class="menu-item-note">350 мл</div>
+      </div>
+      <div class="menu-item fade-up d2">
+        <div class="menu-item-name">Раф «Пряная тыква»</div>
+        <div class="menu-item-price">260 / 290 ₽</div>
+        <div class="menu-item-note">220 мл / 350 мл</div>
+      </div>
+      <div class="menu-item fade-up d3">
+        <div class="menu-item-name">Какао с манго и чили</div>
+        <div class="menu-item-price">260 / 290 ₽</div>
+        <div class="menu-item-note">220 мл / 350 мл</div>
+      </div>
+      <div class="menu-item fade-up d1">
+        <div class="menu-item-name">Ореховый какао с маршмеллоу</div>
+        <div class="menu-item-price">260 / 290 ₽</div>
+        <div class="menu-item-note">220 мл / 350 мл</div>
+      </div>
+    </div>
+
+    <div class="drinks-group-title" style="margin-top:1.5rem">Глинтвейн и пунши — 350 мл</div>
+    <div class="menu-grid">
+      <div class="menu-item fade-up"><div class="menu-item-name">Глинтвейн безалкогольный</div><div class="menu-item-price">260 ₽</div></div>
+      <div class="menu-item fade-up d1"><div class="menu-item-name">Яблочный пунш с мёдом и мятой</div><div class="menu-item-price">290 ₽</div></div>
+      <div class="menu-item fade-up d2"><div class="menu-item-name">Пунш апельсин – клюква</div><div class="menu-item-price">260 ₽</div></div>
+      <div class="menu-item fade-up d3"><div class="menu-item-name">Пунш малина – маракуйя</div><div class="menu-item-price">260 ₽</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">Матрёшка</div>
+      <div class="footer-logo-sub">кофе да выпечка</div>
+      <p class="footer-desc">Уютное место, где каждая чашка наполняет сердце теплом и вдохновением.</p>
+    </div>
+    <div>
+      <div class="footer-h">Контакты</div>
+      <div class="footer-info">
+        <p>📍 ул. Советская, 46, г. Троицк</p>
+        <p style="margin-top:.7rem">📞 <a href="tel:+79954620708">+7 (995) 462-07-08</a></p>
+        <p style="margin-top:.7rem">Пн–Пт: 09:00 – 21:00<br>Сб–Вс: 10:00 – 22:00</p>
+      </div>
+    </div>
+    <div>
+      <div class="footer-h">Соцсети</div>
+      <div class="social-row">
+        <a href="https://vk.com/matryoshka74" target="_blank" rel="noopener" class="social-btn">ВКонтакте</a>
+        <a href="https://instagram.com/matreshka_coffee74" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Матрёшка — кофе да выпечка. Троицк</span>
+    <span>ул. Советская, 46 · <a href="tel:+79954620708" style="color:inherit">+7 (995) 462-07-08</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
